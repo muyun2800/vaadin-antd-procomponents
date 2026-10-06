@@ -1,0 +1,33 @@
+<project name="MyProject" default="build" basedir=".">
+    <description>Project Description</description>
+
+
+    <target name="build">
+
+        <!--        <echo>删除文件夹1...</echo>-->
+        <!--        <delete dir="vaadin-antd/target" />-->
+        <!--       <delete dir="vaadin-antd/node_modules" />-->
+        <!--        <echo> echo>删除文件1...</echo>-->
+        <!--        <delete file="vaadin-antd/package.json" />-->
+        <!--        <delete file="vaadin-antd/pnpm-lock.yaml" />-->
+        <!--        <delete file="vaadin-antd/pnpm-lock.yaml" />-->
+        <!--        <delete file="vaadin-antd/tsconfig.json" />-->
+        <!--        <delete file="vaadin-antd/types.d.ts" />-->
+        <!--        <delete file="vaadin-antd/vite.config.ts" />-->
+        <!--        <delete file="vaadin-antd/vite.generated.ts" />-->
+
+
+        <echo>echo>删除文件夹2...</echo>
+        <delete dir="vaadin-antd-demo/target"/>
+        <!--        <delete dir="vaadin-antd-demo/node_modules" />-->
+        <delete dir="vaadin-antd-demo/src/main/bundles"/>
+        <delete dir="vaadin-antd-demo/src/main/frontend/generated"/>
+
+        <echo>echo>删除文件2...</echo>
+        <!--        <delete file="vaadin-antd-demo/tsconfig.json" />-->
+
+
+    </target>
+
+
+</project>
