@@ -7,7 +7,7 @@
     <groupId>io.gitee.muyun2800</groupId>
     <artifactId>vaadin-antd-procomponents</artifactId>
     <name>vaadin-antd-procomponents</name>
-    <version>1.0.0</version>
+    <version>1.0.0-SNAPSHOT</version>
 
     <description>
         vaadin-antd-procomponents 是ant design procomponents的vaadin实现，让java开发人员只使用java语言就可以快速开发出ant design风格的中后台界面。
